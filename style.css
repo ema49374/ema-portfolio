@@ -109,6 +109,21 @@ nav a {
     font-weight: bold;
     transition: 0.3s;
 }
+section {
+    background: linear-gradient(135deg, #ffffff, #e0f5ee);
+    padding: 35px;
+    margin: 30px auto;
+    border-radius: 18px;
+    box-shadow: 0 5px 18px rgba(23, 107, 91, 0.15);
+    border: 1px solid #c5e8dc;
+}
+
+section h2 {
+    color: #176b5b;
+    background: #d5f2e8;
+    padding: 12px;
+    border-radius: 10px;
+}
 
 nav a:hover {
     color: #23a18a;
