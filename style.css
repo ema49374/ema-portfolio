@@ -102,3 +102,28 @@ footer {
         margin: 8px;
     }
 }
+.project-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.project-card {
+    background: white;
+    width: 220px;
+    padding: 25px;
+    border-radius: 18px;
+    border: 2px solid #23a18a;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.12);
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.project-card h3 {
+    color: #176b5b;
+}
