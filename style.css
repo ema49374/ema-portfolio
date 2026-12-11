@@ -5,7 +5,7 @@
 body {
     margin: 0;
     font-family: Arial, sans-serif;
-    background: #f0f4f8;
+    background: #eaf4f0;
     text-align: center;
     color: #333;
 }
@@ -18,12 +18,14 @@ header {
 
 header h1 {
     font-size: 35px;
-    margin-bottom: 10px;
 }
 
 nav {
-    background: #222;
-    padding: 18px;
+    background: #173b35;
+    padding: 20px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
 }
 
 nav a {
@@ -31,24 +33,30 @@ nav a {
     text-decoration: none;
     margin: 15px;
     font-weight: bold;
+    transition: 0.3s;
 }
 
 nav a:hover {
-    color: #23a18a;
+    color: #a8f5d5;
+    border-bottom: 2px solid #a8f5d5;
 }
 
 section {
-    background: white;
+    background: linear-gradient(135deg, #ffffff, #d9f5e9);
     margin: 30px auto;
-    padding: 30px;
+    padding: 35px;
     width: 85%;
     max-width: 850px;
-    border-radius: 12px;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    border-radius: 18px;
+    border: 1px solid #b8e5d3;
+    box-shadow: 0 5px 18px rgba(23, 107, 91, 0.15);
 }
 
-h2 {
+section h2 {
     color: #176b5b;
+    background: #c8eddd;
+    padding: 14px;
+    border-radius: 10px;
 }
 
 .profile-pic {
@@ -93,39 +101,4 @@ footer {
     nav a {
         margin: 8px;
     }
-}
-nav {
-    background: #173b35;
-    padding: 20px;
-    position: sticky;
-    top: 0;
-    z-index: 100;
-}
-
-nav a {
-    color: white;
-    text-decoration: none;
-    margin: 15px;
-    font-weight: bold;
-    transition: 0.3s;
-}
-section {
-    background: linear-gradient(135deg, #ffffff, #e0f5ee);
-    padding: 35px;
-    margin: 30px auto;
-    border-radius: 18px;
-    box-shadow: 0 5px 18px rgba(23, 107, 91, 0.15);
-    border: 1px solid #c5e8dc;
-}
-
-section h2 {
-    color: #176b5b;
-    background: #d5f2e8;
-    padding: 12px;
-    border-radius: 10px;
-}
-
-nav a:hover {
-    color: #23a18a;
-    border-bottom: 2px solid #23a18a;
 }
